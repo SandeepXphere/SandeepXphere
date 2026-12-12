@@ -1,6 +1,6 @@
 # Hi, I'm Sandeep 👋
 
-**Biomedical Science Undergraduate · Science Author · Interactive Visualizer Builder**
+**Biomedical Science Undergraduate · Science Author · Interactive Science tool Builder**
 
 I build browser-based scientific visualizers, biostatistics tools, and structured study resources to make data analysis, experimental reasoning, and science concepts intuitive and accessible.
 
